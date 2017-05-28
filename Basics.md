@@ -1,6 +1,8 @@
 <center><h1>Basics</h1></center>
----
-<center><h3>Variables</h3></center>
+
+<ce
+***
+nter><h2>Variables</h2></center>
 
 **Java**
 
@@ -24,7 +26,7 @@
    c = 1
 ```
 
-<center><h3>Nullability</h3></center>
+<center><h2>Nullability</h2></center>
 
 **Java**
 
