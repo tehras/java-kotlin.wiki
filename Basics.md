@@ -1,8 +1,7 @@
 <center><h1>Basics</h1></center>
 
-<ce
 ***
-nter><h2>Variables</h2></center>
+<center><h2>Variables</h2></center>
 
 **Java**
 
@@ -25,6 +24,8 @@ nter><h2>Variables</h2></center>
    var c: Int = 0
    c = 1
 ```
+
+***
 
 <center><h2>Nullability</h2></center>
 
