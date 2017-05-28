@@ -2,6 +2,6 @@
 
 A guide for Java to Kotlin transition
 
-* [Basics](basics.md)
+* [Basics](https://github.com/tehras/java-kotlin/wiki/Basics)
 * [Methods](https://www.google.com)
 * [Classes](https://www.google.com)
