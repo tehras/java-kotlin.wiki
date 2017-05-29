@@ -40,8 +40,8 @@ long t1 = today.getTime(); //NullPointerException
 //Simple Synthax
 val today: Date? = null
 //do
-val t1 = today?.time //t1 = null
-val t2 = today?.time ?: 0L //t2 = 0L
+val t1 = today?.time //t1 (Long?) = null
+val t2 = today?.time ?: 0L //t2 (Long) = 0L
 	
 //do not
 val t4: Long = today.time //Compilation Error!
