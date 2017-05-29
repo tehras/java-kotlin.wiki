@@ -1,5 +1,6 @@
 <center><h2>Sections</h2></center>
 ***
+
 * [Variables](#variables)
 * [Nullibility](#nullibility)
 * [Strings](#strings)
@@ -274,4 +275,3 @@ list.filter { it != "two" } //skipts "two"
     .forEach { print(it) } //will print >> 12
     
 ```
-
