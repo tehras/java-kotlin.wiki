@@ -1,4 +1,16 @@
-<center><h2>Variables</h2></center>
+<center><h2>Sections</h2></center>
+***
+* [Variables](#variables)
+* [Nullibility](#nullibility)
+* [Strings](#strings)
+* [Casting](#casting)
+* [When / Switch](#when)
+* [Loops](#loops)
+* [Collections](#collections)
+
+***
+
+<center><h2 id="variables">Variables</h2></center>
 
 **Java**
 
@@ -24,7 +36,7 @@ c = 1
 
 ***
 
-<center><h2>Nullability</h2></center>
+<center><h2 id="nullibility">Nullibility</h2></center>
 
 **Java**
 
@@ -86,7 +98,7 @@ homePhoneNumber.text = profile?.numbers?.homeNumber ?: "N/A" //Optionals Chainin
 ***
 
 
-<center><h2>Strings</h2></center>
+<center><h2 id="strings">Strings</h2></center>
 
 **Java**
 
@@ -105,7 +117,7 @@ val fullName = "$firstName $lastName"
 val initials = "${firstName.substring(0, 1)}${lastName.substring(0, 1)}" //expressions within text
 ```
 
-<center><h2>Casting</h2></center>
+<center><h2 id="casting">Casting</h2></center>
 
 **Java**
 
@@ -128,7 +140,7 @@ if (activity is AppCompatActivity) {
 }
 ```
 
-<center><h2>When / Switch</h2></center>
+<center><h2 id="when">When / Switch</h2></center>
 
 **Java**
 
@@ -190,7 +202,7 @@ when(bodyPart) { //It's a lot more versatile
 
 ```
 
-<center><h2>For Loops</h2></center>
+<center><h2 id="loops">For Loops</h2></center>
 
 **Java**
 
@@ -228,7 +240,7 @@ for ((key, value) in map) print("$key $value")
 
 ```
 
-<center><h2>Collections</h2></center>
+<center><h2 id="collections">Collections</h2></center>
 
 **Java**
 
