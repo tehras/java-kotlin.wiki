@@ -6,6 +6,8 @@ A guide for Java to Kotlin transition
 * [Methods](https://github.com/tehras/java-kotlin/wiki/Methods)
 * [Classes](https://github.com/tehras/java-kotlin/wiki/Classes)
 
+***
+
 Great resources:
 - https://kotlinlang.org/docs/reference/
 - https://fabiomsr.github.io/from-java-to-kotlin/index.html
