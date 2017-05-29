@@ -88,7 +88,6 @@ homePhoneNumber.text = profile?.numbers?.homeNumber ?: "N/A" //Optionals Chainin
 
 <center><h2>Strings</h2></center>
 
-
 **Java**
 
 ```Java
@@ -107,6 +106,7 @@ val initials = "${firstName.substring(0, 1)}${lastName.substring(0, 1)}" //expre
 ```
 
 <center><h2>Casting</h2></center>
+
 **Java**
 
 ```Java
@@ -129,6 +129,7 @@ if (activity is AppCompatActivity) {
 ```
 
 <center><h2>When / Switch</h2></center>
+
 **Java**
 
 ```Java
