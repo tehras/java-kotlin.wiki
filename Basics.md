@@ -1,6 +1,3 @@
-<center><h1>Basics</h1></center>
-
-***
 <center><h2>Variables</h2></center>
 
 **Java**
