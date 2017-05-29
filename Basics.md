@@ -1,4 +1,5 @@
 <center><h2>Sections</h2></center>
+
 ***
 
 * [Variables](#variables)
@@ -270,8 +271,9 @@ val list = arrayListOf("one", "two", "three") //or you can use listOf()
 val map = hashMapOf("one" to 1, "two" to 2, "three" to 3) //or you can use mapOf()
 
 list.forEach { print(it) } //by default it is the list item
-list.filter { it != "two" } //skipts "two"
+list.filter { it != "two" } //skips "two"
     .map { map[it] } //changes the object from "one" to 1
     .forEach { print(it) } //will print >> 12
     
 ```
+
