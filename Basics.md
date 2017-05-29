@@ -190,6 +190,7 @@ when(bodyPart) { //It's a lot more versatile
 ```
 
 <center><h2>For Loops</h2></center>
+
 **Java**
 
 ```Java
@@ -225,3 +226,39 @@ for ((index, item) in collection.withIndex()) print("$index $item")
 for ((key, value) in map) print("$key $value")
 
 ```
+
+<center><h2>Collections</h2></center>
+
+**Java**
+
+```Java
+List<String> list = Arrays.asList("one", "two", "three");
+Map<String, Integer> map = new HashMap<>();
+map.put("one", 1);
+map.put("two", 2);
+map.put("three", 3);
+
+for (String item : list) {
+    System.out.print(item);
+}
+for (String item : list) {
+    if (item.equals("two")) {
+        System.out.print(map.get(item));
+    }
+}
+
+```
+
+**Kotlin**
+
+```Kotlin
+val list = arrayListOf("one", "two", "three") //or you can use listOf()
+val map = hashMapOf("one" to 1, "two" to 2, "three" to 3) //or you can use mapOf()
+
+list.forEach { print(it) } //by default it is the list item
+list.filter { it != "two" }
+    .map { map[it] }
+    .forEach { print(it) } //will print >> 12
+    
+```
+
