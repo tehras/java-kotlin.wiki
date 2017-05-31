@@ -5,10 +5,10 @@
 * [First Function!](#first)
 * [Arguments and Overloads](#args)
 * [Named Arguments](#named_args)
-* [Single Expression](#singl_expression)
+* [Single Expression](#single_expression)
 * [Generics](#generics)
 * [Extensions](#extensions)
-* [Operators](#operators)
+* [Operators and More](#operators)
 
 ***
 
@@ -92,7 +92,7 @@ fun populateName() {
 }
 ```
 
-<center><h2 id="singl_expression">Single Expression</h2></center>
+<center><h2 id="single_expression">Single Expression</h2></center>
 
 ***Java***
 
