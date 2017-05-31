@@ -3,7 +3,7 @@
 A guide for Java to Kotlin transition
 
 * [Basics](https://github.com/tehras/java-kotlin/wiki/Basics)
-* [Methods](https://github.com/tehras/java-kotlin/wiki/Methods)
+* [Methods and Functions](https://github.com/tehras/java-kotlin/wiki/Methods-And-Functions)
 * [Classes](https://github.com/tehras/java-kotlin/wiki/Classes)
 
 ***
