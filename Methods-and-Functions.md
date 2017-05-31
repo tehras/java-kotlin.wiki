@@ -206,6 +206,6 @@ fun runIt() {
 infix fun View.isBackgroundColor(color: Color): Boolean = this.background == color
 
 fun callInfix() {
-    view isBackgroundColor Color.RED //looks like hume language almost
+    view isBackgroundColor Color.RED //looks like human language almost
 }
 ```
