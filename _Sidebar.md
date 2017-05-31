@@ -6,7 +6,7 @@
 * [When / Switch](https://github.com/tehras/java-kotlin/wiki/Basics#when)
 * [Loops](https://github.com/tehras/java-kotlin/wiki/Basics#loops)
 * [Collections](https://github.com/tehras/java-kotlin/wiki/Basics#collections)
-### [Methods](https://github.com/tehras/java-kotlin/wiki/Methods-And-Functions)
+### [Methods and Functions](https://github.com/tehras/java-kotlin/wiki/Methods-And-Functions)
 * [First Function!](https://github.com/tehras/java-kotlin/wiki/Methods-And-Functions#first)
 * [Arguments and Overloads](https://github.com/tehras/java-kotlin/wiki/Methods-And-Functions#args)
 * [Named Arguments](https://github.com/tehras/java-kotlin/wiki/Methods-And-Functions#named_args)
